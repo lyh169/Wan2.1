@@ -103,6 +103,7 @@ def gradio_interface():
                             maximum=1000,
                             value=50,
                             step=1)
+
                         guide_scale = gr.Slider(
                             label="Guide scale",
                             minimum=0,
@@ -179,17 +180,8 @@ def _parse_args():
 if __name__ == '__main__':
     args = _parse_args()
 
-    print("Step1: Init prompt_expander...", end='', flush=True)
-    if args.prompt_extend_method == "dashscope":
-        prompt_expander = DashScopePromptExpander(
-            model_name=args.prompt_extend_model, is_vl=False)
-    elif args.prompt_extend_method == "local_qwen":
-        prompt_expander = QwenPromptExpander(
-            model_name=args.prompt_extend_model, is_vl=False, device=0)
-    else:
-        raise NotImplementedError(
-            f"Unsupport prompt_extend_method: {args.prompt_extend_method}")
-    print("done", flush=True)
+    print("Step1: Init prompt_expander... skipped (disabled)")
+    prompt_expander = None
 
     print("Step2: Init 1.3B t2v model...", end='', flush=True)
     cfg = WAN_CONFIGS['t2v-1.3B']
@@ -205,4 +197,4 @@ if __name__ == '__main__':
     print("done", flush=True)
 
     demo = gradio_interface()
-    demo.launch(server_name="0.0.0.0", share=False, server_port=7860)
+    demo.launch(server_name="0.0.0.0", share=False, server_port=6006, root_path="https://xtlhr2afuhdcpc-8100.proxy.runpod.net/ed1")

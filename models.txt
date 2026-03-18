@@ -1,0 +1,58 @@
+odels# tree
+.
+├── NSFW_Wan_1.3b-litter
+│   ├── LICENSE.txt
+│   ├── README.md
+│   ├── Wan2.1_VAE.pth
+│   ├── assets
+│   │   ├── comp_effic.png
+│   │   ├── data_for_diff_stage.jpg
+│   │   ├── i2v_res.png
+│   │   ├── logo.png
+│   │   ├── t2v_res.jpg
+│   │   ├── vben_1.3b_vs_sota.png
+│   │   ├── vben_vs_sota.png
+│   │   ├── video_dit_arch.jpg
+│   │   └── video_vae_res.jpg
+│   ├── config.json
+│   ├── configuration.json
+│   ├── diffusion_pytorch_model.safetensors
+│   ├── examples
+│   │   └── i2v_input.JPG
+│   ├── google
+│   │   └── umt5-xxl
+│   │       ├── special_tokens_map.json
+│   │       ├── spiece.model
+│   │       ├── tokenizer.json
+│   │       └── tokenizer_config.json
+│   ├── models_t5_umt5-xxl-enc-bf16.pth
+│   ├── nsfw_lora_wan_1.3b.safetensors
+│   └── prompting-guide.json
+├── Wan2.1-T2V-1.3B
+│   ├── LICENSE.txt
+│   ├── README.md
+│   ├── Wan2.1_VAE.pth
+│   ├── assets
+│   │   ├── comp_effic.png
+│   │   ├── data_for_diff_stage.jpg
+│   │   ├── i2v_res.png
+│   │   ├── logo.png
+│   │   ├── t2v_res.jpg
+│   │   ├── vben_1.3b_vs_sota.png
+│   │   ├── vben_vs_sota.png
+│   │   ├── video_dit_arch.jpg
+│   │   └── video_vae_res.jpg
+│   ├── config.json
+│   ├── configuration.json
+│   ├── diffusion_pytorch_model.safetensors
+│   ├── examples
+│   │   └── i2v_input.JPG
+│   ├── google
+│   │   └── umt5-xxl
+│   │       ├── special_tokens_map.json
+│   │       ├── spiece.model
+│   │       ├── tokenizer.json
+│   │       └── tokenizer_config.json
+│   └── models_t5_umt5-xxl-enc-bf16.pth
+└── ani_wan2.1
+    └── aniWan2114BFp8E4m3fn_t2v13B.safetensors
